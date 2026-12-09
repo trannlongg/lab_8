@@ -1,0 +1,3 @@
+Model,Test Accuracy
+Baseline Logistic Regression,0.816
+Optimized Random Forest,0.904
